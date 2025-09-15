@@ -1,0 +1,4 @@
+dependencies {
+     implementation project(":rewards-data-model")
+     implementation project(":rewards-dao")
+}

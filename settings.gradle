@@ -1,0 +1,12 @@
+println("-- Start In Root Settings.gradle...")
+
+rootProject.name = 'rewards'
+
+// submodules
+include 'rewards-app'
+include 'rewards-dao'
+include 'rewards-data-model'
+include 'rewards-api'
+
+println("-- Finish In Root Settings.gradle...")
+
